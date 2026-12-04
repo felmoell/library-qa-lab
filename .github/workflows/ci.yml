@@ -345,7 +345,7 @@ jobs:
       # Posts the test results as a comment on the pull request and updates it on every new push
       - name: Comment results on pull request
         if: github.event_name == 'pull_request'
-        uses: allure-framework/allure-action@a3ab9652beb040d940b562c00e999c7735f22906 # v0.11.2
+        uses: allure-framework/allure-action@af095ddc06c6b9767d2989c43a4c5b18769f21c3 # v0.13.0
         with:
           report-directory: site
 
